@@ -16,8 +16,7 @@ Note that my-site will be the folder name underneath the current folder that you
 4. Strips the template's git history and re-initializes a fresh repo.
 5. Renames the copied `package.json`'s `name` field to match your project.
 6. Writes the site's address, title and description to `config.json`.
-7. Asks for theme to apply (default or the themes in [Vanilla Gorilla Themes](../vanilla-gorilla-themes/)
-8. Prints next steps.
+7. Prints next steps.
 
 No auto-install. This tool's only job is to hand you a clean copy of the template; everything else (the build pipeline, page scaffolding, deploy workflows) is documented in the [template repo](https://github.com/exhibita/vanilla-gorilla)'s own README.
 
@@ -65,12 +64,12 @@ The theme files use the `AGPL-3.0-or-later` license, the same as the template. A
 The new site gets the current `main` branch of the template. The template version is in `package.json`:
 
 ```json
-"vanillaGorilla": { "templateVersion": 2 }
+"vanillaGorilla": { "templateVersion": 4 }
 ```
 
 The CLI changes only the `name` field and, with a theme, adds the `theme` key. The new site keeps this marker and the template's license (`AGPL-3.0-or-later`). The smoke test checks this.
 
-[Gorilla To Go](https://gorillatogo.app) is a phone app that edits Vanilla Gorilla sites. It needs template version 2 or newer. To upgrade an older site, see [UPGRADE-v2.md](https://github.com/exhibita/vanilla-gorilla/blob/main/docs/UPGRADE-v2.md) in the template repository.
+[Gorilla To Go](https://gorillatogo.app) is a phone app that edits Vanilla Gorilla sites. It needs template version 2 or newer. Links pages need version 3. Blog post pictures and badges need version 4. To upgrade an older site, see the `UPGRADE-v*.md` files in the [docs folder](https://github.com/exhibita/vanilla-gorilla/tree/main/docs) of the template repository.
 
 ## Updates
 
